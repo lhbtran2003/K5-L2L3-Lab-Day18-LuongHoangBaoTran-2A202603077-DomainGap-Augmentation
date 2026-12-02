@@ -1,0 +1,15 @@
+{
+  "note": "Thử mosaic và mixup để kiểm tra augmentation nâng cao khi huấn luyện.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.5,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
